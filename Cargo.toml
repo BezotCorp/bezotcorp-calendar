@@ -1,9 +1,13 @@
 [package]
-name = "common_calendar"
+name = "bezotcorp-calendar"
 version = "0.1.0"
 edition = "2024"
-description = "Common calendar utilities"
+description = "Gregorian calendar utilities for leap years, month lengths, and date parsing."
 license = "Apache-2.0"
+repository = "https://github.com/BezotCorp/bezotcorp-calendar"
+readme = "README.md"
+keywords = ["calendar", "date", "gregorian"]
+categories = ["date-and-time"]
 
 [dependencies]
 chrono = "0.4"
