@@ -1,4 +1,3 @@
-// projects/libraries/core/foundation/common_calendar/src/calendar.rs
 use chrono::NaiveDate;
 
 /// Represents a simple calendar utility.
